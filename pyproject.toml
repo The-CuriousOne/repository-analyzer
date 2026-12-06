@@ -1,0 +1,36 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "repo-analyzer"
+version = "0.1.0"
+description = "A tool for analyzing repositories and generating JSON and PDF reports."
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pymupdf",
+    "python-docx",
+    "reportlab>=4.2",
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+
+[project.scripts]
+repo-analyzer = "repo_analyzer.cli:main"
+
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+
+[tool.setuptools.packages.find]
+where = ["src"]

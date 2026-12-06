@@ -1,0 +1,4 @@
+pytest
+pymupdf
+python-docx
+reportlab
